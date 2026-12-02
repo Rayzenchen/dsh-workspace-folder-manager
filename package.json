@@ -1,0 +1,70 @@
+{
+  "name": "@local/dsh-workspace-folder-manager",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "DSH plugin: keep each workspace's folder association live, flag a missing folder on the sidebar icon, and re-associate a workspace while its sessions follow the new folder.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "dsh",
+    "cordis",
+    "sidebar",
+    "workspace",
+    "folder",
+    "web-ui",
+    "plugin"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.2.3-alpha.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "author": "Rayzenchen",
+  "homepage": "https://github.com/Rayzenchen/dsh-workspace-folder-manager#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rayzenchen/dsh-workspace-folder-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rayzenchen/dsh-workspace-folder-manager/issues"
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check client.js"
+  }
+}

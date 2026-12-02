@@ -1,0 +1,10 @@
+# Bundle patch for @local/dsh-workspace-folder-manager 1.0.0.
+#
+# One Host row owns two owner-only Web routes: one reports the live status of
+# every Workspace's associated directory, the other updates that association and
+# moves the workspace's Sessions to the new directory.
+# The visible feature is the browser half (`./client`), which draws the red
+# question mark and contributes the workspace context-menu action.
+- insert:
+    - id: dsh-workspace-folder-manager
+      name: '@local/dsh-workspace-folder-manager'
