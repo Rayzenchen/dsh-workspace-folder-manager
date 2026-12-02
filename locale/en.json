@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Workspace folder manager",
-    "description": "Checks live whether each workspace's associated folder still exists at its original path. When the folder is deleted, moved, or inaccessible, a red question mark appears on the folder icon left of the workspace name. Open the workspace's \"...\" menu and choose \"Manage associated folder\" to inspect the current path and pick another folder. Changing the association switches the workspace's sessions to the new folder and keeps them in the workspace; it never moves or deletes files.",
+    "description": "Checks live whether each workspace's associated folder still exists at its original path. When the folder is missing, moved, or inaccessible, a red question mark appears on the folder icon left of the workspace name. Open the workspace's \"...\" menu and choose \"Manage associated folder\" to inspect the current associated folder path and pick another folder. Changing the association switches the workspace's sessions to the new folder and keeps them in the workspace; it does not move or delete old sessions or files.",
     "detail": "docs/DETAIL.md"
   }
 }
