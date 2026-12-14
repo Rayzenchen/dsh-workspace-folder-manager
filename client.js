@@ -784,7 +784,8 @@ window.__ModuleLoader__.load({
         ctx.effect(() => ctx.contextMenus.register({
           id: 'workspace-folder-manager.manage',
           target: 'workspace',
-          order: 250,
+          // After open-in-app (200) and workspace.archiveAllSessions (250), before delete (300).
+          order: 260,
           resolve: target => [{
             id: 'manage',
             label: t('menu.manage'),

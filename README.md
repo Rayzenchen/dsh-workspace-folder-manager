@@ -29,7 +29,7 @@ GitHub 仓库：[Rayzenchen/dsh-workspace-folder-manager](https://github.com/Ray
 
 ## 兼容性
 
-- 适配当前运行的 DSH **0.2.3-alpha.2**。
+- 适配当前运行的 DSH **0.3.0-rc.2**。
 - 与 `@local/dsh-workspace-categories` 兼容：分类插件只做 CSS 排序/卡片和类别节点，不克隆或替换工作区行；本插件只给行写一个 `data-*` 属性和 hover 标题，不插节点。
 - 与 `@local/dsh-workspace-running-indicator` 兼容：运行指示器在名称前插一个 16px 单元格，本插件的问号只落在文件夹/悬停箭头这两个既有单元格上，选择器不重叠。
 - 菜单项通过 `ctx.contextMenus` 注册，不劫持原生菜单 DOM；图标走 `contextMenu.icon` 槽位。

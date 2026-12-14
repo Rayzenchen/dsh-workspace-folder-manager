@@ -29,7 +29,7 @@ Refresh the page after installing. The entry is under any workspace row's “...
 
 ## Compatibility
 
-- Built for the running DSH **0.2.3-alpha.2**.
+- Built for the running DSH **0.3.0-rc.2**.
 - Compatible with `@local/dsh-workspace-categories`: it paints CSS cards/order and inserts its own category nodes but does not clone or replace workspace rows; this plugin only writes one `data-*` attribute and a hover title on the row, inserting no nodes.
 - Compatible with `@local/dsh-workspace-running-indicator`: the spinner occupies a new 16px cell before the title; this plugin paints the existing folder and hover-chevron cells only, so selectors do not overlap.
 - The menu action registers through `ctx.contextMenus`; it does not rewrite the native menu DOM. The icon uses the `contextMenu.icon` slot.
