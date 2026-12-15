@@ -1,5 +1,5 @@
 /**
- * Browser half of `@local/dsh-workspace-folder-manager` 1.0.0.
+ * Browser half of `@local/dsh-workspace-folder-manager` 1.0.1.
  *
  * Three surfaces, all anchored on shipped seams:
  * 1. The workspace context menu gets one data contribution at order 250, so it

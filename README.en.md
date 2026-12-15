@@ -1,6 +1,6 @@
 # Workspace folder manager (@local/dsh-workspace-folder-manager)
 
-DSH plugin **1.0.0**: **checks whether each workspace's associated folder still exists; shows a red question mark on the workspace folder icon when it is deleted or moved; adds “Manage associated folder” to the workspace “...” menu so you can inspect the path, pick another folder, and switch the workspace's sessions to it.**
+DSH plugin **1.0.1**: **checks whether each workspace's associated folder still exists; shows a red question mark on the workspace folder icon when it is deleted or moved; adds “Manage associated folder” to the workspace “...” menu so you can inspect the path, pick another folder, and switch the workspace's sessions to it.**
 
 ![A workspace card connected by a paperclip to an old missing folder and a newly linked folder, showing the rebinding relationship](docs/preview.svg)
 
@@ -53,6 +53,10 @@ Refresh the page after installing. The entry is under any workspace row's “...
 The plugin-page icon is a 36×36 transparent paperclip/chain-link line drawing, redrawn from the supplied reference. The “Manage associated folder” menu row uses the same paperclip motif, matching DSH's `paperclip-outline` stroke and rotated -45° to sit beside “Rename”, “Show in Finder”, and “Delete workspace”.
 
 ## Version history
+
+### 1.0.1
+
+DSH 0.3.0-rc.2 compatibility: declared `engines.dsh: ^0.3.0-rc.2` and moved the workspace menu entry to order 260, avoiding the built-in `archiveAllSessions` at 250.
 
 ### 1.0.0
 

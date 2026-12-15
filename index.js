@@ -1,5 +1,5 @@
 /**
- * Host half of `@local/dsh-workspace-folder-manager` 1.0.0.
+ * Host half of `@local/dsh-workspace-folder-manager` 1.0.1.
  *
  * Two owner-only Web routes back the browser half:
  * - `GET  /plugin/workspace-folder-manager/status` reports, live and uncached,

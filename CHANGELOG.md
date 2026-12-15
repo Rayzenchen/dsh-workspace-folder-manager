@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.1 — 2026-12-15
 
 - Updated compatibility to DSH 0.3.0-rc.2 (`engines.dsh: ^0.3.0-rc.2`).
 - Moved the workspace context-menu contribution from order 250 to 260 so it no longer shares an order with DSH 0.3.0-rc.2's built-in `workspace.archiveAllSessions` action.
