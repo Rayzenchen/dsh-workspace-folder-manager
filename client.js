@@ -1,8 +1,8 @@
 /**
- * Browser half of `@local/dsh-workspace-folder-manager` 1.0.1.
+ * Browser half of `@local/dsh-workspace-folder-manager` 1.0.2.
  *
  * Three surfaces, all anchored on shipped seams:
- * 1. The workspace context menu gets one data contribution at order 250, so it
+ * 1. The workspace context menu gets one data contribution at order 260, so it
  *    sits after open-in-app's "Show in Finder" (200) and before the separator
  *    owned by "Delete workspace" (300).
  * 2. A red question mark is painted over the leading folder cell of a

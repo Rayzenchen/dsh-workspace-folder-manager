@@ -1,6 +1,6 @@
 # Workspace folder manager (@local/dsh-workspace-folder-manager)
 
-DSH plugin **1.0.1**: **checks whether each workspace's associated folder still exists; shows a red question mark on the workspace folder icon when it is deleted or moved; adds “Manage associated folder” to the workspace “...” menu so you can inspect the path, pick another folder, and switch the workspace's sessions to it.**
+DSH plugin **1.0.2**: **checks whether each workspace's associated folder still exists; shows a red question mark on the workspace folder icon when it is deleted or moved; adds “Manage associated folder” to the workspace “...” menu so you can inspect the path, pick another folder, and switch the workspace's sessions to it.**
 
 ![A workspace card connected by a paperclip to an old missing folder and a newly linked folder, showing the rebinding relationship](docs/preview.svg)
 
@@ -29,8 +29,8 @@ Refresh the page after installing. The entry is under any workspace row's “...
 
 ## Compatibility
 
-- Built for the running DSH **0.3.0-rc.2**.
-- Compatible with `@local/dsh-workspace-categories`: it paints CSS cards/order and inserts its own category nodes but does not clone or replace workspace rows; this plugin only writes one `data-*` attribute and a hover title on the row, inserting no nodes.
+- Built for the running DSH **0.3.0-rc.4** (verified against the 0.3.0-rc.4 source).
+- Compatible with `@local/dsh-workspace-categories`: it paints CSS cards/order and inserts its own category nodes but does not clone or replace workspace rows; this plugin only writes two `data-*` attributes (`data-dsh-wfm-missing`, `data-dsh-wfm-title`) and a hover title on the row, inserting no nodes.
 - Compatible with `@local/dsh-workspace-running-indicator`: the spinner occupies a new 16px cell before the title; this plugin paints the existing folder and hover-chevron cells only, so selectors do not overlap.
 - The menu action registers through `ctx.contextMenus`; it does not rewrite the native menu DOM. The icon uses the `contextMenu.icon` slot.
 
@@ -53,6 +53,10 @@ Refresh the page after installing. The entry is under any workspace row's “...
 The plugin-page icon is a 36×36 transparent paperclip/chain-link line drawing, redrawn from the supplied reference. The “Manage associated folder” menu row uses the same paperclip motif, matching DSH's `paperclip-outline` stroke and rotated -45° to sit beside “Rename”, “Show in Finder”, and “Delete workspace”.
 
 ## Version history
+
+### 1.0.2
+
+DSH 0.3.0-rc.4 compatibility: declared `engines.dsh: ^0.3.0-rc.4` and re-checked the plugin's seams against the 0.3.0-rc.4 source.
 
 ### 1.0.1
 

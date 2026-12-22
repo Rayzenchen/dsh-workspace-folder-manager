@@ -1,6 +1,6 @@
 # 工作区关联文件夹管理（@local/dsh-workspace-folder-manager）
 
-DSH 插件 **1.0.1**：**检查每个工作区关联的文件夹是否还在原路径；文件夹被删除或移走后，在工作区名称左侧的文件夹图标上显示红色问号；在工作区“…”菜单里新增“管理关联文件夹”，可以查看当前路径、重新选择文件夹，并把该工作区里的会话一起切换到新文件夹。**
+DSH 插件 **1.0.2**：**检查每个工作区关联的文件夹是否还在原路径；文件夹被删除或移走后，在工作区名称左侧的文件夹图标上显示红色问号；在工作区“…”菜单里新增“管理关联文件夹”，可以查看当前路径、重新选择文件夹，并把该工作区里的会话一起切换到新文件夹。**
 
 ![工作区卡片通过回形针连接旧的丢失文件夹和新的关联文件夹，展示换绑关系](docs/preview.svg)
 
@@ -29,8 +29,8 @@ GitHub 仓库：[Rayzenchen/dsh-workspace-folder-manager](https://github.com/Ray
 
 ## 兼容性
 
-- 适配当前运行的 DSH **0.3.0-rc.2**。
-- 与 `@local/dsh-workspace-categories` 兼容：分类插件只做 CSS 排序/卡片和类别节点，不克隆或替换工作区行；本插件只给行写一个 `data-*` 属性和 hover 标题，不插节点。
+- 适配当前运行的 DSH **0.3.0-rc.4**（已对照 0.3.0-rc.4 源码核对）。
+- 与 `@local/dsh-workspace-categories` 兼容：分类插件只做 CSS 排序/卡片和类别节点，不克隆或替换工作区行；本插件只给行写两个 `data-*` 属性（`data-dsh-wfm-missing`、`data-dsh-wfm-title`）和 hover 标题，不插节点。
 - 与 `@local/dsh-workspace-running-indicator` 兼容：运行指示器在名称前插一个 16px 单元格，本插件的问号只落在文件夹/悬停箭头这两个既有单元格上，选择器不重叠。
 - 菜单项通过 `ctx.contextMenus` 注册，不劫持原生菜单 DOM；图标走 `contextMenu.icon` 槽位。
 
@@ -53,6 +53,10 @@ GitHub 仓库：[Rayzenchen/dsh-workspace-folder-manager](https://github.com/Ray
 插件页图标是 36×36 透明底的**回形针/链环**线稿，按参考图重绘；菜单里的“管理关联文件夹”使用同一回形针意象、DSH `paperclip-outline` 同款描边，并旋转 -45° 与“重命名”“在 Finder 中显示”“删除工作区”的图标风格一致。
 
 ## 版本历史
+
+### 1.0.2
+
+适配 DSH 0.3.0-rc.4：更新 `engines.dsh` 为 `^0.3.0-rc.4`，并对照 rc.4 源码复核兼容性。
 
 ### 1.0.1
 

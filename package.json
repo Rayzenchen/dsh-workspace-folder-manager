@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-workspace-folder-manager",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "type": "module",
   "license": "MIT",
@@ -19,7 +19,7 @@
   ],
   "engines": {
     "node": ">=20",
-    "dsh": "^0.3.0-rc.2"
+    "dsh": "^0.3.0-rc.4"
   },
   "exports": {
     ".": "./index.js",

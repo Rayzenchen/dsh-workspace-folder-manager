@@ -1,4 +1,4 @@
-# Bundle patch for @local/dsh-workspace-folder-manager 1.0.1.
+# Bundle patch for @local/dsh-workspace-folder-manager 1.0.2.
 #
 # One Host row owns two owner-only Web routes: one reports the live status of
 # every Workspace's associated directory, the other updates that association and

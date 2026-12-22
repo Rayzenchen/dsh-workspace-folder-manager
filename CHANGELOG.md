@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 — 2026-12-22
+
+- Updated compatibility to DSH 0.3.0-rc.4 (`engines.dsh: ^0.3.0-rc.4`).
+- Re-verified the plugin's Host, Client, and DOM/CSS seams against DSH 0.3.0-rc.4; no source logic changes were required.
+
 ## 1.0.1 — 2026-12-15
 
 - Updated compatibility to DSH 0.3.0-rc.2 (`engines.dsh: ^0.3.0-rc.2`).
